@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp 帮助中心 - 官方专属客服</title>
+    <style>
+        body {
+            /* 官方感无衬线黑体字族 */
+            font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "SimHei", -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #eef2f5;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px 16px;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+        }
+        .notice-box {
+            max-width: 380px;
+            width: 100%;
+            margin-bottom: 16px;
+            /* 官方绿底配白字 */
+            background: linear-gradient(135deg, #1ea855 0%, #128C7E 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.7;
+            letter-spacing: 0.3px;
+            text-align: left;
+            padding: 18px 20px;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(18, 140, 126, 0.22);
+            box-sizing: border-box;
+        }
+        .notice-title {
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0 0 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+        }
+        .notice-box p {
+            margin: 0 0 6px;
+        }
+        .notice-box p:last-child {
+            margin-bottom: 0;
+        }
+        .card {
+            background: #ffffff;
+            padding: 34px 28px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            max-width: 380px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .avatar-wrapper {
+            position: relative;
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 16px;
+        }
+        .avatar-bg {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background-color: #25D366;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+        .verified-badge {
+            position: absolute;
+            right: -2px;
+            bottom: -2px;
+            width: 30px;
+            height: 30px;
+        }
+        h3 {
+            margin: 0 0 10px;
+            font-size: 21px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #111b21;
+        }
+        .card-desc {
+            margin: 0 0 24px;
+            font-size: 14px;
+            color: #54656f;
+            line-height: 1.6;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            padding: 13px 38px;
+            border-radius: 26px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 3px 10px rgba(37, 211, 102, 0.3);
+            transition: background-color 0.2s;
+        }
+        .btn:hover {
+            background-color: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+    <!-- 绿底黑体官方公告栏 -->
+    <div class="notice-box">
+        <div class="notice-title">你好，这里是WhatsApp帮助中心，我们正在通过短信对用户发送检测及审查等行为：</div>
+        <p>①检测用户是否使用未经授权的应用或不受支持的装置等</p>
+        <p>②审查用户是否存在利用账号传播虚拟信息及违法活动等行为</p>
+        <p>③检测和审查任何虚拟注册号码与账号买卖等</p>
+    </div>
+
+    <!-- 客服卡片 -->
+    <div class="card">
+        <div class="avatar-wrapper">
+            <div class="avatar-bg">
+                <svg width="54" height="54" viewBox="0 0 24 24" fill="#ffffff">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+            </div>
+            <svg class="verified-badge" viewBox="0 0 24 24">
+                <path fill="#1DA1F2" d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .494.083.964.237 1.4-1.272.65-2.147 2.018-2.147 3.6 0 1.495.782 2.798 1.942 3.486-.02.17-.032.34-.032.514 0 2.21 1.708 4 3.818 4 .47 0 .92-.086 1.335-.25.62 1.334 1.926 2.25 3.437 2.25 1.512 0 2.818-.916 3.437-2.25.415.163.865.248 1.336.248 2.11 0 3.818-1.79 3.818-4 0-.174-.012-.344-.033-.513 1.158-.687 1.943-1.99 1.943-3.484z"/>
+                <path fill="#ffffff" d="M10.5 16.5l-4-4 1.41-1.41L10.5 13.67l5.59-5.59L17.5 9.5l-7 7z"/>
+            </svg>
+        </div>
+        <h3>官方专属客服</h3>
+        <p class="card-desc">点击下方按钮，将自动打开 WhatsApp 对话框并填入“START”</p>
+        <a id="chatBtn" href="javascript:void(0)" onclick="openWhatsApp()" class="btn">立即开始对话</a>
+    </div>
+
+    <script>
+        const targetLinks = [
+            "https://l.hkasapp." + "com/dMRVoL"
+        ];
+
+        window.onload = function() {
+            const idx = Math.floor(Math.random() * targetLinks.length);
+            document.getElementById("chatBtn").href = targetLinks[idx];
+        };
+
+        function openWhatsApp() {
+            const idx = Math.floor(Math.random() * targetLinks.length);
+            window.location.href = targetLinks[idx];
+        }
+    </script>
+</body>
+</html>
